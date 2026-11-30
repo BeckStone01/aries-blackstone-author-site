@@ -47,6 +47,8 @@
   }
   </script>
   <link rel="stylesheet" href="/trilogy-books.css">
+  <link rel="stylesheet" href="/quantum-billboard.css">
+  <script defer src="/quantum-billboard.js"></script>
 </head>
 <body>
   <header class="site-header" data-site-header>
@@ -66,15 +68,61 @@
   </header>
 
   <main class="page-main books-main">
-    <section class="page-hero">
-      <div class="container section-title">
-        <p class="section-kicker">Books</p>
-        <h1>Read the Quantum Series</h1>
-        <p>Start with Quantum Edge, continue through Quantum Pursuit, and follow the conflict into Quantum Divide.</p>
+    <section class="q-feature" aria-labelledby="quantum-series-title">
+      <h1 id="quantum-series-title" class="q-sr">Read the Quantum Series</h1>
+      <figure class="q-visual"><video class="q-media" muted playsinline loop preload="metadata"
+        width="672" height="864" poster="/media/quantum-cover-sweep-poster.jpg"
+        aria-label="The three Quantum Series covers change with a blue-silver sweep">
+        <source src="/media/quantum-cover-sweep-42s.mp4" type="video/mp4">
+      </video></figure>
+      <div class="q-copy">
+        <div class="q-panels">
+          <div class="q-panel" data-book="0">
+            <p class="q-eyebrow">The Quantum Series<i aria-hidden="true"></i><b>Book One</b></p>
+            <h2 class="q-head">Quantum Edge</h2>
+            <p class="q-sub">The Enigma of Ladonna Stone</p>
+            <p class="q-blurb">Ladonna Stone faces a skeptical board on her first day as CEO. How can she earn their trust when her best work is classified?</p>
+            <div class="q-links">
+              <a class="q-book" href="/quantum-edge">Explore this book <span aria-hidden="true">→</span></a>
+              <a class="q-all" href="#trilogy-reading-order">View the series</a>
+            </div>
+          </div>
+          <div class="q-panel" data-book="1" inert aria-hidden="true">
+            <p class="q-eyebrow">The Quantum Series<i aria-hidden="true"></i><b>Book Two</b></p>
+            <h2 class="q-head">Quantum Pursuit</h2>
+            <p class="q-sub">Hunt for the Spy</p>
+            <p class="q-blurb">Justin suspects the woman he loves is a spy. Ladonna and her AI, Aliah, must find out who is trying to steal their quantum technology.</p>
+            <div class="q-links">
+              <a class="q-book" href="/quantum-pursuit">Explore this book <span aria-hidden="true">→</span></a>
+              <a class="q-all" href="#trilogy-reading-order">View the series</a>
+            </div>
+          </div>
+          <div class="q-panel" data-book="2" inert aria-hidden="true">
+            <p class="q-eyebrow">The Quantum Series<i aria-hidden="true"></i><b>Book Three</b></p>
+            <h2 class="q-head">Quantum Divide</h2>
+            <p class="q-sub">Forces in Conflict</p>
+            <p class="q-blurb">Ladonna’s technology could save lives, but governments want control. How long can she ask people to wait for help she can give them now?</p>
+            <div class="q-links">
+              <a class="q-book" href="/quantum-divide">Explore this book <span aria-hidden="true">→</span></a>
+              <a class="q-all" href="#trilogy-reading-order">View the series</a>
+            </div>
+          </div>
+        </div>
+        <div class="q-utility">
+          <a class="q-essay" href="/inside-the-quantum-series/why-i-created-dr-ladonna-stone">Who is Dr. Ladonna Stone?</a>
+          <div class="q-controls" role="group" aria-label="Featured book controls" hidden>
+              <button type="button" class="q-choice" data-select="0" aria-label="Show Quantum Edge" aria-pressed="true"></button>
+              <button type="button" class="q-choice" data-select="1" aria-label="Show Quantum Pursuit" aria-pressed="false"></button>
+              <button type="button" class="q-choice" data-select="2" aria-label="Show Quantum Divide" aria-pressed="false"></button>
+              <button type="button" class="q-motion" aria-label="Play cover animation">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
+              </button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section books-section">
+    <section id="trilogy-reading-order" class="section books-section">
       <div class="container">
         <h2>The trilogy in reading order</h2>
         <div class="book-grid">
