@@ -1,0 +1,29 @@
+.audiobook-sample {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 23rem;
+  margin: .8rem 0 0;
+  padding: .65rem 0 0;
+  border-top: 1px solid currentColor;
+}
+/* Book descriptions reserve five lines; sample labels must not inherit that space. */
+.child-book-copy .audiobook-sample .audiobook-sample-label,
+.audiobook-sample .audiobook-sample-label {
+  min-height: 0;
+  margin: 0 0 .3rem !important;
+  font-size: .9rem !important;
+  line-height: 1.4 !important;
+  color: inherit;
+}
+.audiobook-sample audio {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 3rem;
+  margin: 0 0 .3rem;
+}
+.audiobook-sample .text-link {
+  display: inline-block;
+  margin: .07rem 0 0;
+  font-size: .9rem;
+}
